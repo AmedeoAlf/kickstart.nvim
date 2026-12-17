@@ -3,12 +3,6 @@
 --
 -- See the kickstart.nvim README for more information
 
--- ---@module 'lazy'
--- ---@type LazySpec
--- return {
---   { 'akinsho/toggleterm.nvim', version = '*', config = true },
--- }
-
 -- Iterate over all Lua files in the plugins directory and load them.
 -- `vim.fs.dir()` iteration order is unspecified and must not be relied upon.
 local plugins_dir = vim.fs.joinpath(vim.fn.stdpath 'config', 'lua', 'custom', 'plugins')
