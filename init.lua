@@ -707,6 +707,8 @@ do
     },
   }
 
+  servers = vim.tbl_extend('force', servers, require 'custom.custom_lsp')
+
   vim.pack.add {
     gh 'neovim/nvim-lspconfig',
     gh 'mason-org/mason.nvim',
